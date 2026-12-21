@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Aadesh Lokhande</h1>
+<h1 align="center">Hi 👋, I'm Adesh Lokhande</h1>
 <h3 align="center">Python Developer — Django • Flask • FastAPI • REST APIs</h3>
 
 - 🎓 MCA student, building web apps and teaching programming
