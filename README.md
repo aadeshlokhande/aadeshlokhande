@@ -53,6 +53,21 @@
 - **[CProgramming](https://github.com/aadeshlokhande/CProgramming)** — C practice (400+ programs) & stack implementation
 - **[CPP](https://github.com/aadeshlokhande/CPP)** — C++ practice and notes
 
+
+## 🗂️ Repository Guide
+
+| Repository | What's inside |
+|---|---|
+| [Projects](https://github.com/aadeshlokhande/Projects) | 15+ projects — Django e-commerce, Flask, Node.js APIs, bots, mini-apps |
+| [Chrome-Extensions](https://github.com/aadeshlokhande/Chrome-Extensions) | Smart Text Expander (published) + more extensions |
+| [Portfolio](https://github.com/aadeshlokhande/Portfolio) | Portfolio website — [live site](https://aadeshlokhande.github.io/Portfolio/) |
+| [PythonFiles](https://github.com/aadeshlokhande/PythonFiles) | 1,000+ Python files — projects, DSA, courses, data science |
+| [MCA](https://github.com/aadeshlokhande/MCA) | MCA coursework + Drug Recommendation System |
+| [Amazon-Sales-Dashboard-PowerBi](https://github.com/aadeshlokhande/Amazon-Sales-Dashboard-PowerBi) | Power BI dashboard on 20K-row sales data |
+| [Bvoc](https://github.com/aadeshlokhande/Bvoc) | B.Voc Software Development — all 6 semesters |
+| [CProgramming](https://github.com/aadeshlokhande/CProgramming) | 421 C programs |
+| [CPP](https://github.com/aadeshlokhande/CPP) | C++ practice & notes |
+
 ### Languages & tools
 Python • Django • Flask • FastAPI • JavaScript • Node.js • HTML/CSS • SQL • Git • Linux • Docker
 
